@@ -103,7 +103,7 @@ public class AbstractDA<T> {
      * @param t
      */
     public void update(T t) {
-        StringBuilder query = new StringBuilder("UPDATE ");
+        StringBuilder query = new StringBuilder(" UPDATE ");
         query.append(type.getSimpleName()).append(" SET ");
 
         Field[] fields = type.getDeclaredFields();
